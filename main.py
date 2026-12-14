@@ -1,7 +1,8 @@
 import os
 
+# Polish pass: same formula, tightened wording to stay well inside limits.
 TEXT = (
-    "Formula: '[product, colour/material] on [seamless background colour], "
+    "Formula: '[product, colour/material] on [seamless backdrop colour], "
     "[45-degree hero angle], soft diffused key light from upper left, gentle "
     "fill, crisp focus on [key detail], subtle soft shadow, one [lifestyle "
     "prop], premium e-commerce style, photorealistic, no text, no hands, "
